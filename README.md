@@ -24,9 +24,7 @@ By December 24th, you'll have run every whole number from 1 to 24 miles — tota
 
 ## Try It
 
-👉 **[Launch the Calendar](https://yourusername.github.io/running-advent-calendar/)** 
-
-*(Replace with your actual GitHub Pages URL)*
+👉 **[Launch the Calendar](https://bretwilkins.github.io/running-advent-calendar/)** 
 
 ## Tech Details
 
